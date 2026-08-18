@@ -1,0 +1,11 @@
+{
+    "login": {
+        "username": "standard_user",
+        "password": "secret_sauce"
+    },
+    "user": {
+        "firstName": "Jane",
+        "lastName": "Doe",
+        "zip": "1234"
+    }
+}
